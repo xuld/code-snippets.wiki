@@ -32,7 +32,7 @@ npm 组件名                   | TPack-Utils 对应的组件函数
 `cli-truncate`              | `truncateString`
 `ansi-color-table`          | `formatTable`
 `chunk-text`                | `splitString`
--                           | `formatList`
+--                          | `formatList`
 `console-log-tree`          | `formatTree`
 `formatter-codeframe`       | `formatCodeFrame`
 `ansicolor`                 | `ansiToHTML`
@@ -66,7 +66,7 @@ npm 组件名                   | TPack-Utils 对应的组件函数
 `restore-cursor`            | `showCursor`
 `clear-cli`                 | `clear`
 `node-console-input`        | `input`
--                           | `select`
+--                          | `select`
 
 #### `crypto` 模块
 
@@ -126,8 +126,8 @@ npm 组件名                   | TPack-Utils 对应的组件函数
 `html-decoder`              | `decodeHTML`
 `html-entity-decoder`       | `decodeHTML`
 `html-encoder-decoder`      | `encodeHTML`, `decodeHTML`
--                           | `quoteHTMLAttribute`
--                           | `quoteHTMLAttribute`, `unquoteHTMLAttribute`
+--                          | `quoteHTMLAttribute`
+--                          | `quoteHTMLAttribute`, `unquoteHTMLAttribute`
 `html-parser`               | `parseHTML`
 
 #### `lineColumn` 模块
@@ -136,7 +136,7 @@ npm 组件名                   | TPack-Utils 对应的组件函数
 ----------------------------|----------------------------------------
 `lines-and-columns`         | `indexToLineColumn`, `lineColumnToIndex`
 `find-line-column`          | `indexToLineColumn`, `lineColumnToIndex`
--                           | `buildIndexCache`
+--                          | `buildIndexCache`
 
 #### `matcher` 模块
 
